@@ -19,6 +19,7 @@ Estudiante de 5° año de Ingeniería Civil en Computación, mención Informáti
 | **[DocuLens](https://github.com/Locmat/doculens)** | Datos & IA (`pgvector`) | Pipeline ETL idempotente (SHA-256) y buscador híbrido SQL (`tsvector` GIN + `pgvector` HNSW con *Reciprocal Rank Fusion*) sobre normativa chilena en FastAPI, PostgreSQL 16 y Next.js 14. | [![CI](https://github.com/Locmat/doculens/actions/workflows/ci.yml/badge.svg)](https://github.com/Locmat/doculens/actions/workflows/ci.yml) |
 | **[SysPulse](https://github.com/Locmat/syspulse)** | Infraestructura Linux & DevOps | Agente de observabilidad y auditoría de *hardening* para servidores RHEL/Linux (`systemd`, `/var/log/secure`), API FastAPI + PostgreSQL 16 con alertas deduplicadas, CI con Trivy e IaC en Azure Bicep. | [![CI](https://github.com/Locmat/syspulse/actions/workflows/ci.yml/badge.svg)](https://github.com/Locmat/syspulse/actions/workflows/ci.yml) |
 | **[ParBench](https://github.com/Locmat/parbench)** | Cómputo Paralelo (C++20 / OpenMP) | Suite reproducible de benchmarks paralelos (*cache-tiled MatMul*, convolución 2D y Monte Carlo determinista), alcanzando hasta **6.96x** de *speedup* con verificación numérica automatizada (`CTest`). | [![CI](https://github.com/Locmat/parbench/actions/workflows/ci.yml/badge.svg)](https://github.com/Locmat/parbench/actions/workflows/ci.yml) |
+| **[Análisis de Accidentes — DWH](https://github.com/Locmat/Analisis-de-Accidentes-de-Transito)** | Data Warehouse & BI | Proceso ETL en Python (`COPY` masivo y auditoría) y modelo dimensional en esquema estrella en PostgreSQL 16 (`FACT` + 4 dimensiones) sobre **670.679 registros** viales (DfT UK). | [Repositorio](https://github.com/Locmat/Analisis-de-Accidentes-de-Transito) |
 | **[Escuela de Conductores CR](https://github.com/Locmat/escuela-conductores-cr)** | Web Comercial | Sitio web en producción con SEO local y captación directa vía WhatsApp para cliente real en Santiago. | [Ver sitio en vivo](https://escuela-conductores-cr.vercel.app/) |
 
 ---
@@ -28,7 +29,7 @@ Estudiante de 5° año de Ingeniería Civil en Computación, mención Informáti
 | Categoría | Tecnologías y herramientas |
 |---|---|
 | **Lenguajes** | Python, TypeScript, SQL, C++20, Bash, HTML5 / CSS3 |
-| **Backend & Datos** | FastAPI, SQLAlchemy 2.0, PostgreSQL 16 (`RLS`, `pgvector`, `tsvector`), Pytest, APIs REST, RBAC |
+| **Backend & Datos** | FastAPI, SQLAlchemy 2.0, PostgreSQL 16 (`RLS`, `pgvector`, `tsvector`), Pytest, APIs REST, RBAC, Data Warehousing (Esquema Estrella), ETL |
 | **Frontend** | Next.js 14, React, Tailwind CSS, Accesibilidad WCAG AA |
 | **Cloud, Contenedores & CI/CD** | Docker, Docker Compose, Microsoft Azure (Container Apps, ACR, PostgreSQL Flexible Server, Key Vault, Blob Storage, Bicep IaC), GitHub Actions, Trivy, Vercel |
 | **Sistemas & Certificación** | **Red Hat System Administration I (RH124)** — Red Hat Enterprise Linux 9.3, `systemd`, WSL |
